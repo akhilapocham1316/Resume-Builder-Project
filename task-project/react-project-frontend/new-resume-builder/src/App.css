@@ -1,0 +1,257 @@
+*,
+body {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  /* font-family: 'Montserrat', sans-serif; */
+  /* font-family: 'Pathway Extreme', sans-serif; */
+  /* font-family: 'Playfair Display', serif; */
+  font-family: 'Roboto Slab', serif;
+  /* font-family: 'Tilt Neon', cursive; */
+}
+
+a.active {
+  /* background-color: #2d7788; */
+  background-color: rgb(56, 51, 51);
+  border-radius: 10px;
+}
+
+.left-side-wrapper {
+  background-color: white;
+}
+
+.role {
+  color: rgb(58, 54, 54);
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.icon {
+  margin-right: 5px;
+  font-size: 18px;
+  vertical-align: middle;
+}
+
+.contact-wrapper {
+  margin-left: 20px;
+}
+
+.education-wrapper {
+  margin-left: 20px;
+  padding-bottom: 40px;
+}
+
+.header {
+  color: rgb(82, 75, 75);
+  text-transform: uppercase;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.head-edu {
+  font-size: 16px;
+}
+
+.heading2 {
+  text-transform: uppercase;
+  font-size: 23px;
+  font-weight: 800;
+  /* color: #2d7788; */
+  color: rgb(82, 75, 75);
+}
+
+.para {
+  line-height: 1.5;
+  font-size: 18px;
+}
+
+.item {
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+.theme-progress-bar {
+  /* background-color: #42A8C0 !important; */
+  background-color: #5ca0ae !important;
+}
+
+.title {
+  font-size: 14px;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.sidebar {
+  background: #D9D9D9;
+  color: black;
+}
+
+.profile-wrapper {
+  background: rgba(0, 0, 0, 0.2);
+  text-align: center;
+  color: #fff;
+}
+
+.heading {
+  font-size: 30px;
+  font-weight: 600;
+  color: rgb(65, 60, 60);
+}
+
+@media screen and (max-width:1160px) {
+  .education-wrapper {
+    text-align: center;
+  }
+
+  .contact-wrapper {
+    text-align: center;
+  }
+
+  .button-wrapper {
+    text-align: center;
+  }
+}
+
+.stepper-form {
+  display: flex;
+  justify-content: center !important;
+  flex-wrap: wrap;
+}
+
+.btn-color {
+  background-color: #35c3c1 !important;
+  transform: scale(1);
+}
+
+.btn-color:hover {
+  transition: 1s ease-out 1s;
+  transform: scale(1.2);
+}
+
+.icon {
+  color: #35c3c1;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.icon-parent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.account-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background-color: #35c3c1;
+  height: 50px;
+  width: 50px;
+}
+
+.wrapper {
+  background-color: #f5f6f8;
+}
+
+.p-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 10px 20px;
+  box-shadow: 2px 2px 5px grey;
+  width: 320px;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+
+.p-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.s-wrap {
+  display: flex;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  width: 300px;
+  border-radius: 5px;
+  height: 35px;
+  padding: 5px;
+  border: 1px solid;
+}
+
+.tab-btn {
+  display: flex;
+  justify-content: center;
+
+}
+
+.lay {
+  min-height: 90vh;
+}
+
+.project-parent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: 50px;
+}
+
+/* .project-parent {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-items: center;
+  align-items: center;
+  grid-template-rows:  1fr 1fr;
+  gap: 20px;
+} */
+
+.project-item-image {
+  width: 500px;
+}
+
+/* .grid-p{
+  display: grid;
+  justify-items: center;
+  align-items: center;
+  grid-template-columns: 1fr 1fr;
+  row-gap: 10px;
+  grid-template-areas:"a a a b"
+                      "a a a c";
+} */
+.p-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  height: 70vh;
+}
+
+.box {
+  height: 60px;
+  width: 60px;
+  border: 3px solid;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  border-style: outset;
+  background-color: aquamarine;
+  margin: 10px;
+}
+
+.favorite {
+  background-color:#EA906C;
+}
+/* home.jsx */
+.spinner{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
